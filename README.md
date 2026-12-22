@@ -2,7 +2,6 @@
 
 A cross-platform mobile logistics system built with **Flutter**, **Dart**, and **Firebase Cloud Firestore** to automate field sales, daily delivery routing, and water desalination subscription management.
 
-> **Portfolio Case Study:** [View full case study](https://rimakasem234-sudo.github.io/my-portfolio/projects/al-ghadir-ro.html)
 
 ---
 
