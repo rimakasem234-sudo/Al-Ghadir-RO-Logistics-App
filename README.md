@@ -12,7 +12,7 @@ A cross-platform mobile logistics system built with **Flutter**, **Dart**, and *
 - **One-Tap WhatsApp Integration:** Direct customer updates and invoicing workflows.
 - **PDF Invoicing & Visit Alerts:** Automated invoice generation paired with push notifications via **Firebase Cloud Messaging (FCM)**.
 - **Arabic RTL Interface:** Mobile UI designed specifically for Arabic right-to-left field operations.
-- **Visual Identity:** Custom corporate business cards and CMYK-optimized marketing flyers.
+- **Visual Identity:** Custom corporate business cards.
 
 ---
 
@@ -38,20 +38,17 @@ The architecture follows four integrated layers with a closed-loop feedback mech
 
 ## App Screens & Visual Identity
 
-### 1. Add Subscriber
-![Add Subscriber Screen](images/alghadir-add.jpg.jpeg)
+<p align="center">
+  <img src="images/alghadir-add.jpg.jpeg" width="200" alt="Add Subscriber" />
+  <img src="images/alghadir-details.jpg.jpeg" width="200" alt="Subscription Details" />
+  <img src="images/alghadir-route.jpg.jpeg" width="200" alt="Daily Route View" />
+  <img src="images/alghadir-notification.jpg.jpeg" width="200" alt="Scheduled Visit Alert" />
+</p>
 
-### 2. Subscription Details
-![Subscription Details Screen](images/alghadir-details.jpg.jpeg)
-
-### 3. Daily Route View
-![Daily Route View Screen](images/alghadir-route.jpg.jpeg)
-
-### 4. Scheduled Visit Alert
-![Scheduled Visit Alert](images/alghadir-notification.jpg.jpeg)
-
-### 5. Brand Identity — Business Card
-![Corporate Business Card Mockup](images/alghadir-business-card.jpg.jpeg)
+### Brand Identity — Business Card
+<p align="center">
+  <img src="images/alghadir-business-card.jpg.jpeg" width="480" alt="Corporate Business Card Mockup" />
+</p>
 
 ---
 
